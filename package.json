@@ -69,7 +69,7 @@
     "@types/bun": "1.4.5",
     "@types/cross-spawn": "6.0.6",
     "citty": "0.2.2",
-    "cross-spawn": "7.0.6",
+    "cross-spawn": "7.1.2",
     "eslint": "10.15.0",
     "typescript": "6.0.3",
     "typescript-eslint": "8.74.0",
